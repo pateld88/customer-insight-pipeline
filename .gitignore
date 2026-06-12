@@ -1,0 +1,9 @@
+CONTEXT.md
+Blok - Engineer Exercise 1.pdf
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.env
